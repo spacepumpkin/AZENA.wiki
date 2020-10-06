@@ -12,19 +12,19 @@ Include bonus (stretch) features that you will implement given enough time
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating chirps & likes)
 
-### 2. Hosting on Heroku (1 day)
+### 2. Hosting on Heroku (0.5 days)
 * Project will be accessible via Heroku
 
 ## Version 2 (4 days)
 ### 3. Projects (2 days)
-Logged in users can create projects
-Logged in Users can view a list of projects
-Logged in users can edit existing projects
+* Logged in users can create projects
+* Logged in Users can view a list of projects
+* Logged in users can edit existing projects
 
 ### 4. Teams (2 days)
-Logged in users can join a team
-Logged in users can create projects assigned to their team
-Logged in users can see other members on their team
+* Logged in users can join a team
+* Logged in users can create projects assigned to their team
+* Logged in users can see other members on their team
 
 ## Version 3 (3 days)
 ### 5. Tasks (3 days)
@@ -37,5 +37,5 @@ Logged in users can see other members on their team
 * Each user has their own profile
 
 ## Bonus
-### 6. Calendar (04/12/2018, 1 day)
-### 7. Production README (04/13/2018, 0.5 days)
+### 6. Calendar (2 days)
+### 7. Production README (0.5 days)
