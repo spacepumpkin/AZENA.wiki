@@ -19,7 +19,7 @@
 |-------------------	|---------------	|---------------------------	|
 | `id`              	| integer       	| not null, primary key     	|
 | `name`            	| string        	| not null                  	|
-| `description`     	| string        	|                           	|
+| `description`     	| text          	|                           	|
 | `created_at`    	| datetime      	| not null              	|
 | `updated_at`    	| datetime      	| not null              	|
 
@@ -28,7 +28,7 @@
 |-----------------	|---------------	|---------------------------	|
 | `id`            	| integer       	| not null, primary key     	|
 | `name`          	| string        	| not null, indexed, unique 	|
-| `description`   	| string        	|                           	|
+| `description`   	| text          	|                           	|
 | `team_id`       	| integer       	| not null                  	|
 | `created_at`    	| datetime      	| not null              	|
 | `updated_at`    	| datetime      	| not null              	|
