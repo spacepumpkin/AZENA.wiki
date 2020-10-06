@@ -2,10 +2,6 @@
 
 Asana is a project management app that allows users and teams to centralize and distribute all of their project tasks.
 
-2 days for major features (posts, comments, users, etc)
-1 day for minor features (likes, follows, profiles, etc)
-Include bonus (stretch) features that you will implement given enough time
-
 ## Version 1 (3 days)
 ### 1. User Authentication: New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out
