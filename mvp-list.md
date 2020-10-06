@@ -18,7 +18,7 @@ Include bonus (stretch) features that you will implement given enough time
 ## Version 2 (4 days)
 ### 3. Projects (2 days)
 * Logged in users can create projects
-* Logged in Users can view a list of projects
+* Logged in users can view a list of projects
 * Logged in users can edit existing projects
 
 ### 4. Teams (2 days)
