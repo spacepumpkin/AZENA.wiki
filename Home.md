@@ -5,4 +5,4 @@ Welcome to the aA-Full-Stack-Project wiki!
 * [Schema](schema)
 * [Sample State](sample-state)
 * [Frontend routes and components](frontend-routes)
-* [Backend routes](backend-routes)
+* [Backend routes](https://github.com/spacepumpkin/aA-Full-Stack-Project/wiki/Backend-Routes)
