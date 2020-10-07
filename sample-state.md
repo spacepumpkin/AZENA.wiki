@@ -1,7 +1,6 @@
 # Sample Frontend State
 
 ```js
-let sampleState = 
 {
   entities: {
     workspaces: {
