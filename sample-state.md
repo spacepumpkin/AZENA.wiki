@@ -48,33 +48,36 @@
       }
     },
     tasks: {
-      73: {
-        id: 73,
-        name: "implement user sign up form",
-        dueDate: "2020-10-31",
-        description: "add user sign up form to frontend",
-        priority: "",
-        status: "",
-        projectId: 85,
+      byId: {
+        73: {
+          id: 73,
+          name: "implement user sign up form",
+          dueDate: "2020-10-31",
+          description: "add user sign up form to frontend",
+          priority: "",
+          status: "",
+          projectId: 85,
+        },
+        231: {
+          id: 231,
+          name: "implement user login form",
+          dueDate: "2020-11-05",
+          description: "",
+          priority: "high",
+          status: "on track",
+          projectId: 85,
+        },
+        582: {
+          id: 582,
+          name: "implement user authentication",
+          dueDate: "2020-10-29",
+          description: "user needs to be able to login and maintain session",
+          priority: "",
+          status: "at risk",
+          projectId: 101,
+        },
       },
-      231: {
-        id: 231,
-        name: "implement user login form",
-        dueDate: "2020-11-05",
-        description: "",
-        priority: "high",
-        status: "on track",
-        projectId: 85,
-      },
-      582: {
-        id: 582,
-        name: "implement user authentication",
-        dueDate: "2020-10-29",
-        description: "user needs to be able to login and maintain session",
-        priority: "",
-        status: "at risk",
-        projectId: 101,
-      },
+      allIds: [73, 231, 582]
     },
     assignments: {
       2: {
