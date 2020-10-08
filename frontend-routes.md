@@ -9,8 +9,9 @@
 * `/projects`
   * ProjectIndex
   * TasksSection
-  * TasksList
-  * TasksListItem
+  * TasksSectionList
+  * TasksSectionListItem
+  * ProjectsTaskForm
 * `/tasks`
   * UsersTasksIndex
   * UsersTasksItem
