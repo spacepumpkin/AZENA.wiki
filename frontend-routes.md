@@ -1,20 +1,41 @@
 # Frontend Routes and Components
 
 * `/`
-  * Splash/Landing Home Page
+  * Splash/Landing Page
+* `/create-account`
+  * SessionForm
 * `/login`
   * SessionForm
-* `/signup`
-  * SessionForm
-* `/projects`
-  * ProjectIndex
-  * TasksSection
-  * TasksSectionList
-  * TasksSectionListItem
-  * ProjectsTaskForm
-* `/tasks`
+* `/#/home/:userId`
+  * Header
+  * Sidebar
+  * UsersTasksDueList
+  * UsersTasksItem
+  * UsersProjectsList
+  * UsersProjectItem
+* `/#/:projectId`
+  * Header
+  * Sidebar
+  * ProjectHeader
+  * ProjectNavBar
+  * `/#/:projectId/list`
+    * ListHeader
+    * ListTable
+    * ListProjectSection
+    * ListProjectTask
+    * ListProjectSubtask
+    * ListProjectTaskForm
+  * `/#/:projectId/board`
+    * BoardHeader
+    * BoardBoards
+    * BoardProjectSection
+    * BoardProjectTask
+    * BoardProjectSubtask
+    * BoardProjectTaskForm
+    * BoardProjectSubtaskForm
+* `/#/:userId/tasks`
   * UsersTasksIndex
   * UsersTasksItem
-  * TaskForm
-* `/users/:userId`
+  * UsersTasksForm
+* `/#/users/:userId`
   * ProfileComponent
