@@ -59,7 +59,18 @@
 | `id`            	| integer       	| not null, primary key          	|
 | `user_id`       	| integer       	| not null, indexed, foreign key 	|
 | `task_id`       	| integer       	| not null, indexed, foreign key 	|
-* join/linking table between `tasks` and assigned (0+) `users`
+* join/linking table between `users` (0+) and assigned (0+) `tasks`
 * `user_id` references `users`
 * `task_id` references `tasks`
-* index on `[task_id, user_id]`, unique: true
+* index on `[user_id, task_id]`, unique: true
+
+## `users_projects`
+| **column name** 	| **data type** 	| **details**                    	|
+|-----------------	|---------------	|--------------------------------	|
+| `id`            	| integer       	| not null, primary key          	|
+| `user_id`       	| integer       	| not null, indexed, foreign key 	|
+| `project_id`       	| integer       	| not null, indexed, foreign key 	|
+* join/linking table between `users` (0+) and assigned (0+) `projects`
+* `user_id` references `users`
+* `project` references `projects`
+* index on `[user_id, project_id]`, unique: true
