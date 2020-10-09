@@ -6,7 +6,7 @@
 ## API Endpoints
 ### `users`
 * `POST /api/users` - signup
-* `GET /api/users/:user_id` - show user profile (has task info)
+* `GET /api/users/:user_id` - show user profile (has user's assigned tasks info)
 ***
 
 ### `session`
@@ -37,4 +37,5 @@
 * `POST /api/tasks` - create new task
 * `PATCH /api/tasks/:id` - update task details
 * `DELETE /api/tasks/:id` - destroy task
+
 note: there is no individual `tasks` `GET` route since task info will be pulled in other routes.
