@@ -6,26 +6,26 @@
   * SessionForm
 * `/login`
   * SessionForm
-* `/#/home/:userId`
+* `/home`
   * Header
   * Sidebar
   * UsersTasksDueList
   * UsersTasksItem
   * UsersProjectsList
   * UsersProjectItem
-* `/#/:projectId`
+* `/projects/:projectId`
   * Header
   * Sidebar
   * ProjectHeader
   * ProjectNavBar
-  * `/#/:projectId/list`
+  * `/projects/:projectId/list`
     * ListHeader
     * ListTable
     * ListProjectSection
     * ListProjectTask
     * ListProjectSubtask
     * ListProjectTaskForm
-  * `/#/:projectId/board`
+  * `/projects/:projectId/board`
     * BoardHeader
     * BoardBoards
     * BoardProjectSection
@@ -33,9 +33,8 @@
     * BoardProjectSubtask
     * BoardProjectTaskForm
     * BoardProjectSubtaskForm
-* `/#/:userId/tasks`
+* `/profile`
   * UsersTasksIndex
   * UsersTasksItem
   * UsersTasksForm
-* `/#/users/:userId`
   * ProfileComponent
