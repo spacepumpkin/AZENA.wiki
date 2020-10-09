@@ -6,9 +6,7 @@
 ## API Endpoints
 ### `users`
 * `POST /api/users` - signup
-* `GET /api/users/:user_id` - show user profile
-* `GET /api/workspaces/:workspace_id/users` - index list of users that match a workspace
-  * _nested under_ `workspaces`
+* `GET /api/users/:user_id` - show user profile (has task info)
 ***
 
 ### `session`
@@ -18,6 +16,7 @@
 ***
 
 ### `workspaces`
+* `GET /api/workspaces/:workspace_id` - show workspace (also contains user and project info)
 * `POST /api/workspaces` - create new workspace
 * `PATCH /api/workspaces/:id` - update workspace details
 * `DELETE /api/workspaces/:id` - destroy workspace
@@ -25,7 +24,7 @@
 ***
 
 ### `projects`
-* `GET /api/projects/:id` - show specific project
+* `GET /api/projects/:id` - show specific project (includes projects tasks info)
 * `POST /api/projects` - create new project
 * `PATCH /api/projects/:id` - update project details
 * `DELETE /api/projects/:id` - destroy project
@@ -35,11 +34,7 @@
 ***
 
 ### `tasks`
-* `GET /api/tasks/:task_id` - show specific task
 * `POST /api/tasks` - create new task
 * `PATCH /api/tasks/:id` - update task details
 * `DELETE /api/tasks/:id` - destroy task
-* `GET /api/users/:user_id/tasks` - index list of user's assigned tasks
-  * _nested under_ `users`
-* `GET /api/projects/:project_id/tasks` - index list of tasks that match a project
-  * _nested under_ `projects`
+note: there is no individual `tasks` `GET` route since task info will be pulled in other routes.
