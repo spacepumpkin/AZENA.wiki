@@ -1,8 +1,8 @@
-Welcome to the aA-Full-Stack-Project wiki!
+Welcome to the ZENA wiki!
 
-# Full Stack Design Documents (Asana Clone)
+# Full Stack Design Documents
 
-[Full Stack Live Demo on Heroku](#)
+[Zena on Heroku](#)
 
 * [MVP List](mvp-list)
 * [Schema](schema)
