@@ -4,8 +4,8 @@ Welcome to the ZENA wiki!
 
 [**ZENA** on Heroku](#)
 
-* [MVP List](MVP-List)
-* [Schema](Schema)
-* [Sample State](Sample-State)
-* [Frontend routes and components](Frontend-Routes-and-Components)
-* [Backend routes](Backend-Routes)
+* [MVP List](mvp-list)
+* [Schema](schema)
+* [Sample State](sample-state)
+* [Frontend routes and components](frontend-routes)
+* [Backend routes](backend-routes)
