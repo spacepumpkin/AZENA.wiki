@@ -1,8 +1,8 @@
-Welcome to the ZENA wiki!
+Welcome to the AZENA wiki!
 
 # Full Stack Design Documents
 
-[**ZENA** on Heroku](#)
+[**AZENA** on Heroku](#)
 
 * [MVP List](mvp-list)
 * [Schema](schema)
