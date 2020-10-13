@@ -5,7 +5,7 @@
 |-------------------	|---------------	|---------------------------	|
 | `id`              	| integer       	| not null, primary key     	|
 | `username`        	| string        	| not null, indexed, unique 	|
-| `email`           	| string        	| not null, indexed, unique 	|
+| `email`           	| string        	| indexed, unique       	|
 | `password_digest` 	| string        	| not null                  	|
 | `session_token`   	| string        	| not null, indexed, unique 	|
 | `created_at`      	| datetime      	| not null                  	|
@@ -44,7 +44,7 @@
 | `id`            	| integer       	| not null, primary key 	|
 | `name`          	| string        	| not null              	|
 | `description`   	| text          	|                       	|
-| `due_date`      	| datetime       	| not null              	|
+| `due_date`      	| datetime       	|               	|
 | `priority`      	| string        	|                       	|
 | `status`        	| string        	|                       	|
 | `update`        	| text          	|                       	|
