@@ -5,7 +5,7 @@ Asana is a project management app that allows users and teams to centralize and 
 ### 1. User Authentication: New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in (protected routes)
 
 ### 2. Hosting on Heroku (1 day)
 * Project will be accessible via Heroku
