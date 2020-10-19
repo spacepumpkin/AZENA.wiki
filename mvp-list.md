@@ -10,20 +10,22 @@ Asana is a project management app that allows users and teams to centralize and 
 ### 2. Hosting on Heroku (1 day)
 * Project will be accessible via Heroku
 
-### 3. Projects (2 days)
-* Logged in users can create projects
-* Logged in users can view a list of projects
-* Logged in users can edit existing projects
-
-### 4. Teams/Workspaces (2 days)
-* Logged in users can join a team/workspace
-* Logged in users can create projects assigned to their team/workspace
+### 3. Teams/Workspaces (2 days)
+* Logged in users can create a team/workspace
+* Logged in users can see and navigate through a list of their teams/workspaces
+* Logged in users can join a team/workspace or invite others to a team/workspace
 * Logged in users can see other members on their team/workspace
+
+### 4. Projects (3 days)
+* Logged in users can create projects assigned to a team/workspace
+* Logged in users can view a list of projects under any of their workspaces
+* Logged in users can edit existing projects
 
 ### 5. Tasks (3 days)
 * Logged in users can create tasks
 * Logged in users can have tasks assigned to them or assign to others
-* Logged in users can see a list of their tasks
+* Logged in users can see a list of project tasks under each project
+* Logged in users can see a list of their own tasks
 
 ### 6. Profile for each user (2 days)
 * Each user has their own profile
@@ -31,5 +33,5 @@ Asana is a project management app that allows users and teams to centralize and 
 * Summary of Project for Production
 
 ## Bonus
-### 8. Calendar (2 days)
+### 8. Calendar (4 days)
 ### 9. Comments on Tasks (2 days)
