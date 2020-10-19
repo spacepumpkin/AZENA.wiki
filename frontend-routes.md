@@ -2,22 +2,20 @@
 
 * `/`
   * Splash/Landing Page
-* `/create-account`
+* `/signup`
   * SessionForm
 * `/login`
   * SessionForm
 * `/home`
-  * Header
+  * Topbar
   * Sidebar
   * UsersTasksDueList
   * UsersTasksItem
   * UsersProjectsList
   * UsersProjectItem
 * `/projects/:projectId`
-  * Header
+  * Topbar
   * Sidebar
-  * ProjectHeader
-  * ProjectNavBar
   * `/projects/:projectId/list`
     * ListHeader
     * ListTable
