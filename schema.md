@@ -24,7 +24,7 @@
 | `created_at`    	| datetime      	| not null              	|
 | `updated_at`    	| datetime      	| not null              	|
 * `creator_id` references `users`
-* index on `creator_id`
+* index on `[creator_id, name]`, unique: true
 
 ## `projects`
 | **column name** 	| **data type** 	| **details**               	|
@@ -33,10 +33,12 @@
 | `name`          	| string        	| not null, indexed		|
 | `description`   	| text          	|                           	|
 | `workspace_id`       	| integer       	| not null, indexed, foreign key|
+| `creator_id`       	| integer       	| not null, indexed, foreign key|
 | `created_at`    	| datetime      	| not null              	|
 | `updated_at`    	| datetime      	| not null              	|
 * `workspace_id` references `workspaces`
-* index on `[name, workspace_id]`, unique: true
+* `creator_id` references `users`
+* index on `[workspace_id, name]`, unique: true
 
 ## `tasks`
 | **column name** 	| **data type** 	| **details**           	|
