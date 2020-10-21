@@ -13,6 +13,9 @@
   * UsersTasksItem
   * UsersProjectsList
   * UsersProjectItem
+  * UsersWorkspaceList
+* `/workspaces/:workspaceId`
+  * WorkspaceProjectsList
 * `/projects/:projectId`
   * Topbar
   * Sidebar
